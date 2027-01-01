@@ -1,0 +1,39 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database and Redis
+instance/
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Academic submission report
+Arshmeen_EMP_V2_Project_Report_final.pdf
+
+# Celery runtime files
+celerybeat-schedule*
+celerybeat.pid
+
+# IDE settings
+.vscode/
